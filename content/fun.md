@@ -4,12 +4,13 @@ menu: "main"
 weight: 3
 ---
 
-(updated Oct 2026)
+(updated Dec 2026)
 
 Generally speaking, I like music and video games.
 
 ## Rhythm Games
-I typically hit local Round1s for maimai and beatmania IIDX (SP 1P-side). I plan to get a phoenixwan in November (beatoraja LFG!)  
+I typically hit local Round1s for maimai and beatmania IIDX (SP 1P-side).
+I got my phoenixwan a month ago, beatoraja LFG!  
 I am very grateful that I have made many friends beyond the games. We speak music!
 
 ## Music
@@ -50,7 +51,7 @@ Yonder Voice - 星月トラジコメディー (2017)
 花譜 - 狂想 (2023)  
 
 tn-shi - Synthesis. (2023)  
-Qlarabelle - 天邪鬼 (2021)
+Qlarabelle - 天邪鬼 (2021)  
 BlackY feat. Risa Yuzuki - Starry Colors (2022)  
 MK - Get set, Go! feat. Kanae Asaba (2021)  
 HHHxMMxST - 朧 (Oboro) (2012)  
@@ -85,9 +86,8 @@ How a model rated my gaming taste archetype:
 Besides rhythm games, I also enjoy: pixel graphics, platformers (metroidvania), roguelike/lite, adventure/exploration, bullet hell, automation, strategy (_not_ puzzle), space, action; also some visual novel (voiced ebook with fancy drawings).  
 Basically give my steam profile a look and you will get it.
 
-Things like modded Minecraft and FFXIV were also my good times when I wasn't this chained to improving my life.  
 AE2 is the best Minecraft mod.  
-I'm no longer actively playing FFXIV because they killed BLM gameplay, it's extremely sad but I will take the leave.
+I have been returning to and having a blast with FFXIV again (at this awkward patch 7.59 moment) since my hiatus after I completed 7.0 MSQ. Despite they have completely killed BLM gameplay, I am still looking forward to Evercold as well as what they could bring to all the jobs with the evolved mode changes.  
 
 I watch quite a bit of vtubers and I browse tech news when I'm too tired to work on / play anything.
 
